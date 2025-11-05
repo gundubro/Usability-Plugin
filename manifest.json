@@ -1,0 +1,15 @@
+{
+  "name": "Context-Aware UX Review",
+  "id": "context-aware-ux-review",
+  "api": "1.0.0",
+  "editorType": ["figma", "figjam"],
+  "main": "dist/code.js",
+  "ui": "dist/ui.html",
+  "capabilities": [],
+  "permissions": ["currentuser", "activeusers"],
+  "menu": [
+    {"name": "Open", "command": "open"},
+    {"name": "Analyze Selected Frames", "command": "analyze"},
+    {"name": "Create Annotated Frame", "command": "annotate"}
+  ]
+}

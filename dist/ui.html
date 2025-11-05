@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Context-Aware UX Review</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <div id="root">
+    <div style="padding: 20px; background: white; font-family: Arial, sans-serif;">
+      <h1 style="color: black; font-size: 24px; margin-bottom: 20px;">
+        🎉 Plugin is Working!
+      </h1>
+      <p style="color: gray; margin-bottom: 20px;">
+        If you can see this, the HTML is loading correctly.
+      </p>
+      
+      <button 
+        onclick="alert('Button clicked! HTML is working!')"
+        style="padding: 10px 20px; background-color: #3b82f6; color: white; border: none; border-radius: 5px; cursor: pointer;"
+      >
+        Test Button
+      </button>
+      
+      <div style="margin-top: 20px; padding: 10px; background-color: #f3f4f6; border-radius: 5px;">
+        <h3>Debug Info:</h3>
+        <p>HTML is working: Yes</p>
+        <p>Time: <span id="time"></span></p>
+      </div>
+    </div>
+  </div>
+  
+  <script>
+    console.log('Inline script is running!');
+    document.getElementById('time').textContent = new Date().toLocaleTimeString();
+    
+    // Try to load the React app
+    console.log('Attempting to load React app...');
+    
+    // Create script element for ui.js
+    const script = document.createElement('script');
+    script.type = 'module';
+    script.src = './ui.js';
+    script.onload = function() {
+      console.log('ui.js loaded successfully');
+    };
+    script.onerror = function(error) {
+      console.error('Failed to load ui.js:', error);
+    };
+    document.head.appendChild(script);
+  </script>
+</body>
+</html>

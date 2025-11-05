@@ -1,0 +1,29 @@
+{
+  "name": "context-aware-ux-review",
+  "version": "0.1.0",
+  "description": "AI-powered UX review plugin for Figma with context awareness",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc -p tsconfig.json && cp dist/src/ui.html dist/ui.html && sed -i '' 's|../ui.js|./ui.js|g' dist/ui.html && sed -i '' 's|../ui.css|./ui.css|g' dist/ui.html",
+    "fmt": "prettier -w .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0",
+    "@vitejs/plugin-react": "^4.0.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/figma": "^1.0.0",
+    "tailwindcss": "^3.4.10",
+    "postcss": "^8.4.47",
+    "autoprefixer": "^10.4.20",
+    "prettier": "^3.0.0"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^4.5.4",
+    "pdfmake": "^0.2.10"
+  }
+}
